@@ -147,6 +147,8 @@ footer a{text-decoration:none}
 .lista .esito.ok{color:var(--accent)}.lista .esito.ko{color:var(--bord)}
 .avviso-lista{background:var(--card);border:1px solid var(--accent);border-radius:14px;padding:14px 18px;margin:0 0 18px;max-width:620px;font-weight:600;color:var(--accent)}
 </style>
+<link rel="stylesheet" href="lingua.css">
+<script src="lingua.js" defer></script>
 </head>
 <body>
 
@@ -154,11 +156,12 @@ footer a{text-decoration:none}
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#home"><img class="mark" src="logo.png" alt="" width="36" height="36"><b>Il mio Piano</b></a>
-    <nav aria-label="Principale">
+    <nav class="prima-lingua" aria-label="Principale">
       <a href="#pazienti" data-v="pazienti">Per te</a>
       <a href="professionisti.html"><span class="lungo">Per i professionisti</span><span class="corto">Professionisti</span></a>
       <a class="btn" href="https://app.ilmiopiano.it">Accedi</a>
     </nav>
+    <details class="lingua"><summary aria-label="Lingua: Italiano" title="Lingua: Italiano"><svg class="bandiera" viewBox="0 0 21 14" aria-hidden="true"><path fill="#fff" d="M0 0h21v14H0z"/><path fill="#008C45" d="M0 0h7v14H0z"/><path fill="#CD212A" d="M14 0h7v14h-7z"/></svg><span>IT</span><svg class="freccia" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li><a href="index.html" lang="it" hreflang="it" aria-current="true"><svg class="bandiera" viewBox="0 0 21 14" aria-hidden="true"><path fill="#fff" d="M0 0h21v14H0z"/><path fill="#008C45" d="M0 0h7v14H0z"/><path fill="#CD212A" d="M14 0h7v14h-7z"/></svg><b>IT</b><span>Italiano</span></a></li></ul></details>
   </div>
 </header>
 

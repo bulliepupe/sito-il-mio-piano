@@ -1,0 +1,29 @@
+/* Selettore della lingua nell'header (bandiera e sigla). Per aggiungere una
+   lingua: una riga <li> nel menu di ogni pagina, con il link alla pagina tradotta. */
+:is(#imp,html) .lingua{position:relative;flex:none;margin-left:14px;font:600 .88rem/1 "Inter",-apple-system,"Segoe UI",sans-serif}
+:is(#imp,html) header .prima-lingua{margin-left:auto}
+:is(#imp,html) .lingua summary{display:flex;align-items:center;gap:6px;height:40px;padding:0 10px;border:1px solid var(--border);border-radius:20px;background:var(--card,#fff);color:var(--ink);cursor:pointer;list-style:none;user-select:none}
+.lingua summary::-webkit-details-marker{display:none}
+:is(#imp,html) .lingua .bandiera{flex:none;display:block;width:21px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(30,43,33,.18)}
+:is(#imp,html) .lingua .freccia{flex:none;color:var(--soft)}
+:is(#imp,html) .lingua ul{position:absolute;top:calc(100% + 6px);right:0;z-index:30;margin:0;padding:6px;list-style:none;min-width:156px;background:var(--card,#fff);border:1px solid var(--border);border-radius:14px;box-shadow:0 10px 28px rgba(20,30,22,.18)}
+:is(#imp,html) .lingua li{margin:0}
+:is(#imp,html) .lingua li a{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:400}
+:is(#imp,html) .lingua li a:hover,:is(#imp,html) .lingua li a[aria-current]{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+:is(#imp,html) .lingua li a[aria-current]{font-weight:600}
+:is(#imp,html) .lingua li b{font-weight:700}
+.lingua summary:focus-visible,.lingua li a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:560px){:is(#imp,html) .lingua{margin-left:10px}:is(#imp,html) .lingua summary{height:36px;padding:0 8px;gap:5px}}
+@media(max-width:420px){:is(#imp,html) header.nav .wrap{padding:0 16px;gap:8px}html header.nav nav{gap:9px}:is(#imp,html) .lingua{margin-left:0}:is(#imp,html) header.nav .lingua .freccia{display:none}}
+@media(max-width:345px){html .nav nav{gap:7px;font-size:.76rem}html .nav nav .btn{padding:7px 9px;font-size:.76rem}html .nav .mark{width:28px;height:28px}:is(#imp,html) header.nav .wrap{padding:0 12px;gap:6px}}
+/* professionisti.html: annulla lo stile delle domande frequenti sul selettore */
+:is(#imp,html) details.lingua{border:0;padding:0;background:none}
+:is(#imp,html) details.lingua summary{font:600 .88rem/1 "Inter",-apple-system,"Segoe UI",sans-serif}
+:is(#imp,html) details.lingua summary::after{content:none}
+:is(#imp,html) header :is(.brand,.brand b,.prima-lingua,.prima-lingua a){white-space:nowrap}
+@media(max-width:420px){
+html header .w{padding:0 16px;gap:10px}html header .w .brand{font-size:1.05rem}html header .w .prima-lingua{font-size:.88rem}html header .w .lingua .freccia{display:none}
+}
+@media(max-width:345px){html header .w{padding:0 12px;gap:8px}html header .w .mark{width:28px;height:28px}html header .w .brand{font-size:.95rem;gap:7px}html header .w .prima-lingua{font-size:.8rem}:is(#imp,html) header.nav .brand b{font-size:1rem}}
+@media(max-width:389px){:is(#imp,html) header.nav .brand b{font-size:1.05rem}:is(#imp,html) header.nav nav .btn{padding:8px 11px;font-size:.84rem}:is(#imp,html) header.nav .brand{gap:8px}}
+@media(max-width:345px){:is(#imp,html) header.nav .brand b{font-size:.95rem}:is(#imp,html) header.nav nav .btn{padding:7px 9px;font-size:.76rem}:is(#imp,html) header.nav .mark{width:28px;height:28px}}
