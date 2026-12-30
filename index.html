@@ -61,7 +61,10 @@ section{padding:80px 0}
 .hero{padding:60px 0 40px}
 .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
 .hero p.sub{font-size:1.15rem;color:var(--soft);margin:20px 0 28px;max-width:56ch}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.badge{display:block;height:48px;border-radius:8px}.badge img{display:block;height:48px;width:auto}
+/* il file di Google ha un margine trasparente sopra e sotto: cosi' i due badge sono alti uguali */
+.badge.play img{height:62.5px;margin:-7.25px 0}
 .for{margin-top:22px;font-size:.92rem;color:var(--faint)}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.phone{margin:0 auto}}
 .porte{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}
@@ -220,8 +223,8 @@ footer a{text-decoration:none}
       <h1>Il tuo piano nutrizionale, un pasto alla volta.</h1>
       <p class="sub">Il mio Piano mette sul telefono il piano che ti ha dato il tuo nutrizionista: cosa mangiare oggi, i promemoria all’ora giusta, la lista della spesa della settimana.</p>
       <div class="ctas">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=it.ilmiopiano.app" target="_blank" rel="noopener">Scarica su Google Play</a>
-        <a class="btn" href="https://apps.apple.com/it/app/il-mio-piano-nutrizione/id6846781289" target="_blank" rel="noopener">Scarica su App Store</a>
+        <a class="badge" href="https://apps.apple.com/it/app/il-mio-piano-nutrizione/id6846781289" target="_blank" rel="noopener"><img src="badge-app-store.svg" width="144" height="48" alt="Scarica su App Store"></a>
+        <a class="badge play" href="https://play.google.com/store/apps/details?id=it.ilmiopiano.app" target="_blank" rel="noopener"><img src="badge-google-play.png" width="162" height="63" alt="Disponibile su Google Play"></a>
         <a class="btn ghost" href="#come-inizi">Come si inizia</a>
       </div>
       <p class="for">Disponibile su Google Play per Android e su App Store per iPhone.</p>
@@ -277,8 +280,8 @@ footer a{text-decoration:none}
     <h2>Scarica Il mio Piano</h2>
     <p class="intro">Su Android la trovi su Google Play, su iPhone su App Store. L’essenziale è gratis. Le funzioni Premium sono incluse se ti segue un nutrizionista che usa Il mio Piano; per chi usa l’app da solo arriveranno più avanti.</p>
     <div class="ctas">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=it.ilmiopiano.app" target="_blank" rel="noopener">Scarica su Google Play</a>
-        <a class="btn" href="https://apps.apple.com/it/app/il-mio-piano-nutrizione/id6846781289" target="_blank" rel="noopener">Scarica su App Store</a>
+        <a class="badge" href="https://apps.apple.com/it/app/il-mio-piano-nutrizione/id6846781289" target="_blank" rel="noopener"><img src="badge-app-store.svg" width="144" height="48" alt="Scarica su App Store"></a>
+        <a class="badge play" href="https://play.google.com/store/apps/details?id=it.ilmiopiano.app" target="_blank" rel="noopener"><img src="badge-google-play.png" width="162" height="63" alt="Disponibile su Google Play"></a>
     </div>
   </div>
 </section>
@@ -313,8 +316,8 @@ footer a{text-decoration:none}
     <h2>Il piano che hai, ogni giorno con te.</h2>
     <p>Su Google Play per Android, su App Store per iPhone.</p>
     <div class="ctas" style="justify-content:center">
-      <a class="btn" href="https://play.google.com/store/apps/details?id=it.ilmiopiano.app" target="_blank" rel="noopener">Scarica su Google Play</a>
-      <a class="btn" href="https://apps.apple.com/it/app/il-mio-piano-nutrizione/id6846781289" target="_blank" rel="noopener">Scarica su App Store</a>
+      <a class="badge" href="https://apps.apple.com/it/app/il-mio-piano-nutrizione/id6846781289" target="_blank" rel="noopener"><img src="badge-app-store.svg" width="144" height="48" alt="Scarica su App Store"></a>
+      <a class="badge play" href="https://play.google.com/store/apps/details?id=it.ilmiopiano.app" target="_blank" rel="noopener"><img src="badge-google-play.png" width="162" height="63" alt="Disponibile su Google Play"></a>
     </div>
   </div>
 </section>
@@ -324,7 +327,7 @@ footer a{text-decoration:none}
 
 <footer>
   <div class="wrap">
-    <div>Il mio Piano · Bulli &amp; Pupe S.r.l. · P.IVA 04371320963<br>Via Visconti di Modrone 18A, 20063 Cernusco sul Naviglio (MI) · info@ilmiopiano.it</div>
+    <div>Il mio Piano · Bulli &amp; Pupe S.r.l. · P.IVA 04371320963<br>Via Visconti di Modrone 18A, 20063 Cernusco sul Naviglio (MI) · info@ilmiopiano.it<br><small>Google Play e il logo di Google Play sono marchi di Google LLC. Apple, il logo Apple e App Store sono marchi di Apple Inc.</small></div>
     <nav aria-label="Documenti">
       <a href="privacy.html">Privacy e cookie</a>
       <a href="privacy-pazienti.html">Privacy per i pazienti</a>
